@@ -4,3 +4,34 @@ venv
 .DS_Store
 .idea/
 .python-version
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Claude settings
+.claude/*
+
+# Virtual environments
+.env/
+env/
+.venv/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# IDE files
+*.swp
+*.swo
+*~
+
+# OS files
+Thumbs.db
